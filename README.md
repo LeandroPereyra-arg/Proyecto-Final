@@ -122,8 +122,8 @@ La aplicación se ejecutará en `http://localhost:5173`
 ## 🔐 Credenciales de Prueba
 
 ### SuperAdmin
-- **Usuario**: `superadmin`
-- **Contraseña**: `admin123`
+- **Usuario**: `rootmaster`
+- **Contraseña**: `Root!234`
 
 ### Funcionalidades por Rol
 
